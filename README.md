@@ -66,7 +66,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### B. Negative displacement of core
 
-<img width="1157" height="666" alt="WhatsApp Image 2026-12-05 at 5 38 15 PM" src="https://github.com/user-attachments/assets/c0ece207-0d6d-4d99-bafb-58fd7940176a" />
+<img width="1109" height="1015" alt="WhatsApp Image 2026-12-05 at 5 07 11 PM" src="https://github.com/user-attachments/assets/ae55183e-20db-4662-89fb-86645afc85a8" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
